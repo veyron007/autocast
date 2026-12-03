@@ -1,0 +1,147 @@
+{
+  "run_id": "2026-12-03",
+  "schema_version": 1,
+  "created_at": "2026-12-03T05:50:50.104431+00:00",
+  "config_snapshot": {
+    "voice": "af_heart",
+    "aspect": "1920x1080",
+    "target_len_s": 90
+  },
+  "topic": {
+    "title": "The Day the Mediterranean Vanished Beneath a Wall of Salt",
+    "source": "google-trends-rss",
+    "rank_score": 0.8,
+    "provider": "pollinations-openai"
+  },
+  "script": {
+    "full_text": "The Day the Mediterranean Vanished Beneath a Wall of Salt. Some stories hide in plain sight, waiting for someone to finally look a little closer. Trace it back to the very beginning, and a familiar thing starts to look strange and new. By the end, you will never quite see it the same way again.",
+    "word_count": 55,
+    "provider": "template-fallback"
+  },
+  "shots": [
+    {
+      "idx": 0,
+      "narration": "The Day the Mediterranean Vanished Beneath a Wall of Salt. Some stories hide in plain sight, waiting for someone to finally look a little closer.",
+      "image_prompt": "atmospheric wide establishing shot at soft golden light, film grain, cinematic, moody",
+      "duration_s": 5.5,
+      "motion": "zoom_in",
+      "caption": "A closer look",
+      "image_path": "assets/shot_000.png",
+      "clip_path": null,
+      "audio_start_s": null,
+      "audio_end_s": null
+    },
+    {
+      "idx": 1,
+      "narration": "Trace it back to the very beginning, and a familiar thing starts to look strange and new.",
+      "image_prompt": "extreme close up of an aged, textured surface, moody, high detail, cinematic",
+      "duration_s": 5.5,
+      "motion": "pan_right",
+      "caption": "Back to the start",
+      "image_path": "assets/shot_001.png",
+      "clip_path": null,
+      "audio_start_s": null,
+      "audio_end_s": null
+    },
+    {
+      "idx": 2,
+      "narration": "By the end, you will never quite see it the same way again.",
+      "image_prompt": "slow reveal of a wide landscape at golden hour, hopeful, cinematic, expansive",
+      "duration_s": 5.5,
+      "motion": "zoom_out",
+      "caption": "See it anew",
+      "image_path": "assets/shot_002.png",
+      "clip_path": null,
+      "audio_start_s": null,
+      "audio_end_s": null
+    }
+  ],
+  "audio": null,
+  "assets": null,
+  "video": null,
+  "thumbnail": null,
+  "upload": null,
+  "stages": [
+    {
+      "name": "topic",
+      "status": "completed",
+      "provider_used": "pollinations-openai",
+      "attempts": 1,
+      "error": null,
+      "started_at": "2026-12-03T05:50:50.104659+00:00",
+      "ended_at": "2026-12-03T05:50:56.354539+00:00"
+    },
+    {
+      "name": "script",
+      "status": "completed",
+      "provider_used": "template-fallback",
+      "attempts": 1,
+      "error": null,
+      "started_at": "2026-12-03T05:50:56.355086+00:00",
+      "ended_at": "2026-12-03T05:50:56.637697+00:00"
+    },
+    {
+      "name": "direction",
+      "status": "completed",
+      "provider_used": "template-fallback",
+      "attempts": 1,
+      "error": null,
+      "started_at": "2026-12-03T05:50:56.638239+00:00",
+      "ended_at": "2026-12-03T05:50:56.963230+00:00"
+    },
+    {
+      "name": "images",
+      "status": "completed",
+      "provider_used": "pollinations-flux",
+      "attempts": 1,
+      "error": null,
+      "started_at": "2026-12-03T05:50:56.963857+00:00",
+      "ended_at": "2026-12-03T05:50:58.346736+00:00"
+    },
+    {
+      "name": "tts",
+      "status": "failed",
+      "provider_used": null,
+      "attempts": 1,
+      "error": "AllProvidersFailed: all providers failed -> kokoro-82m: RuntimeError: kokoro unavailable: No module named 'numpy'; edge-tts: WSServerHandshakeError: 403, message='Invalid response status', url='wss://speech.platform.bing.com/consumer/speech/synthesize/readaloud/edge/v1?TrustedClientToken=6A5AA1D4EAFF4E9FB37E23D68491D6F4&ConnectionId=4a928f1352c34947859fff7ac5ac36fc&Sec-MS-GEC=419BB9CCB949B3E70825B8F4D8A17570C1C3F1F71098BA9F382215FAF0640DD0&Sec-MS-GEC-Version=1-143.0.3650.75'; macos-say: RuntimeError: macOS `say` unavailable on this platform",
+      "started_at": "2026-12-03T05:50:58.347245+00:00",
+      "ended_at": "2026-12-03T05:50:59.171682+00:00"
+    },
+    {
+      "name": "assets",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    },
+    {
+      "name": "video",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    },
+    {
+      "name": "thumbnail",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    },
+    {
+      "name": "upload",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    }
+  ]
+}
