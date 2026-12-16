@@ -38,7 +38,7 @@
       "duration_s": 6.5,
       "motion": "pan_right",
       "caption": "No water, no rot",
-      "image_path": null,
+      "image_path": "assets/shot_001.png",
       "clip_path": null,
       "audio_start_s": null,
       "audio_end_s": null
@@ -50,7 +50,7 @@
       "duration_s": 7.0,
       "motion": "zoom_in",
       "caption": "The bees' secret",
-      "image_path": null,
+      "image_path": "assets/shot_002.png",
       "clip_path": null,
       "audio_start_s": null,
       "audio_end_s": null
@@ -105,10 +105,10 @@
       "name": "images",
       "status": "failed",
       "provider_used": null,
-      "attempts": 1,
-      "error": "AllProvidersFailed: all providers failed -> pollinations-flux: HTTPStatusError: Client error '402 Payment Required' for url 'https://image.pollinations.ai/prompt/extreme%20macro%20of%20thick%20golden%20honey%20slowly%20dripping%20in%20a%20glistening%20ribbon%2C%20amber%20light%2C%20appetizing%2C%20cinematic%20detail?width=1920&height=1080&nologo=true&model=flux&seed=1001'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402",
-      "started_at": "2026-12-16T01:42:51.244686+00:00",
-      "ended_at": "2026-12-16T01:42:58.664722+00:00"
+      "attempts": 2,
+      "error": "AllProvidersFailed: all providers failed -> pollinations-flux: HTTPStatusError: Client error '402 Payment Required' for url 'https://image.pollinations.ai/prompt/a%20spoon%20lifting%20glistening%20honey%20from%20an%20open%20jar%20in%20golden%20morning%20light%2C%20warm%2C%20inviting%2C%20cinematic?width=1920&height=1080&nologo=true&model=flux&seed=1003'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402",
+      "started_at": "2026-12-16T16:27:35.407460+00:00",
+      "ended_at": "2026-12-16T16:27:43.530460+00:00"
     },
     {
       "name": "tts",
