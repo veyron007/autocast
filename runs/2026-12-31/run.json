@@ -1,0 +1,159 @@
+{
+  "run_id": "2026-12-31",
+  "schema_version": 1,
+  "created_at": "2026-12-31T13:38:12.745661+00:00",
+  "config_snapshot": {
+    "voice": "af_heart",
+    "aspect": "1920x1080",
+    "target_len_s": 90
+  },
+  "topic": {
+    "title": "The Day the Mediterranean Ran Dry",
+    "source": "google-trends-rss",
+    "rank_score": 0.8,
+    "provider": "pollinations-openai"
+  },
+  "script": {
+    "full_text": "Around six million years ago, one of the world's great seas nearly vanished. The Mediterranean, today a sparkling blue expanse, became a scorched desert of salt, sunk far below the level of the ocean. Its narrow doorway to the Atlantic slowly closed, and under the relentless sun the trapped water began to evaporate faster than any river could refill it, shrinking into scattered, dying salt lakes. It left behind salt deposits kilometers thick, still buried beneath the seabed today. For hundreds of thousands of years the mighty Mediterranean was little more than a deep, blinding, lifeless canyon of white. Then the Atlantic broke through at last, and a waterfall beyond imagining came roaring in, refilling the entire sea in perhaps just a few years, one of the greatest floods the Earth has ever seen.",
+    "word_count": 134,
+    "provider": "template-seed"
+  },
+  "shots": [
+    {
+      "idx": 0,
+      "narration": "Around six million years ago, one of the world's great seas nearly vanished. The Mediterranean, today a sparkling blue expanse, became a scorched desert of salt, sunk far below the level of the ocean.",
+      "image_prompt": "vast cracked salt flat stretching to distant dry mountains under a harsh sun, blinding white and ochre, desolate, cinematic wide shot",
+      "duration_s": 7.0,
+      "motion": "zoom_in",
+      "caption": "A sea turned desert",
+      "image_path": "assets/shot_000.png",
+      "clip_path": null,
+      "audio_start_s": null,
+      "audio_end_s": null
+    },
+    {
+      "idx": 1,
+      "narration": "Its narrow doorway to the Atlantic slowly closed, and under the relentless sun the trapped water began to evaporate faster than any river could refill it, shrinking into scattered, dying salt lakes.",
+      "image_prompt": "aerial view of shrinking briny salt lakes ringed by thick white salt crusts in a sunken basin, surreal, harsh light, cinematic",
+      "duration_s": 6.5,
+      "motion": "pan_left",
+      "caption": "The doorway closed",
+      "image_path": "assets/shot_001.png",
+      "clip_path": null,
+      "audio_start_s": null,
+      "audio_end_s": null
+    },
+    {
+      "idx": 2,
+      "narration": "It left behind salt deposits kilometers thick, still buried beneath the seabed today. For hundreds of thousands of years the mighty Mediterranean was little more than a deep, blinding, lifeless canyon of white.",
+      "image_prompt": "a deep dry canyon floor coated in thick white salt beneath towering rock walls, otherworldly, stark shadows, cinematic",
+      "duration_s": 7.0,
+      "motion": "zoom_in",
+      "caption": "Salt kilometers deep",
+      "image_path": "assets/shot_002.png",
+      "clip_path": null,
+      "audio_start_s": null,
+      "audio_end_s": null
+    },
+    {
+      "idx": 3,
+      "narration": "Then the Atlantic broke through at last, and a waterfall beyond imagining came roaring in, refilling the entire sea in perhaps just a few years, one of the greatest floods the Earth has ever seen.",
+      "image_prompt": "a colossal waterfall thundering through a rocky strait into a vast empty basin, immense spray and power, dramatic, cinematic wide shot",
+      "duration_s": 7.0,
+      "motion": "zoom_out",
+      "caption": "The great flood returned",
+      "image_path": null,
+      "clip_path": null,
+      "audio_start_s": null,
+      "audio_end_s": null
+    }
+  ],
+  "audio": null,
+  "assets": null,
+  "video": null,
+  "thumbnail": null,
+  "upload": null,
+  "stages": [
+    {
+      "name": "topic",
+      "status": "completed",
+      "provider_used": "pollinations-openai",
+      "attempts": 1,
+      "error": null,
+      "started_at": "2026-12-31T13:38:12.745896+00:00",
+      "ended_at": "2026-12-31T13:38:17.682249+00:00"
+    },
+    {
+      "name": "script",
+      "status": "completed",
+      "provider_used": "template-seed",
+      "attempts": 1,
+      "error": null,
+      "started_at": "2026-12-31T13:38:17.682757+00:00",
+      "ended_at": "2026-12-31T13:38:17.957168+00:00"
+    },
+    {
+      "name": "direction",
+      "status": "completed",
+      "provider_used": "template-seed",
+      "attempts": 1,
+      "error": null,
+      "started_at": "2026-12-31T13:38:17.959412+00:00",
+      "ended_at": "2026-12-31T13:38:18.205392+00:00"
+    },
+    {
+      "name": "images",
+      "status": "failed",
+      "provider_used": null,
+      "attempts": 1,
+      "error": "AllProvidersFailed: all providers failed -> pollinations-flux: HTTPStatusError: Client error '402 Payment Required' for url 'https://image.pollinations.ai/prompt/a%20colossal%20waterfall%20thundering%20through%20a%20rocky%20strait%20into%20a%20vast%20empty%20basin%2C%20immense%20spray%20and%20power%2C%20dramatic%2C%20cinematic%20wide%20shot?width=1920&height=1080&nologo=true&model=flux&seed=1003'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402",
+      "started_at": "2026-12-31T13:38:18.205899+00:00",
+      "ended_at": "2026-12-31T13:38:25.463801+00:00"
+    },
+    {
+      "name": "tts",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    },
+    {
+      "name": "assets",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    },
+    {
+      "name": "video",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    },
+    {
+      "name": "thumbnail",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    },
+    {
+      "name": "upload",
+      "status": "pending",
+      "provider_used": null,
+      "attempts": 0,
+      "error": null,
+      "started_at": null,
+      "ended_at": null
+    }
+  ]
+}
